@@ -1,0 +1,13 @@
+name: plugin-overview
+label: Plugin Overview
+version: "0.1.0"
+author: Daniel
+license: MIT
+requires_hermes: ">=0.23.3"
+description: >
+  Cross-profile plugin overview page for Hermes Desktop. Displays every plugin
+  installed in any profile with a multi-select profile dropdown to install,
+  remove, enable, or disable plugins across profiles with confirmation.
+tags: [plugins, profiles, management, admin]
+provides_tools: []
+provides_hooks: []

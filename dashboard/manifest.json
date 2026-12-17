@@ -1,0 +1,7 @@
+{
+  "name": "plugin-overview",
+  "api": "plugin_api.py",
+  "tab": {
+    "hidden": true
+  }
+}
